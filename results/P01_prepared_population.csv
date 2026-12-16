@@ -1,0 +1,5 @@
+grocery_scope_reason,retained_lines,retained_retailer_sales,zero_quantity_lines,zero_sales_lines,positive_discount_lines,eligible_grocery_lines
+eligible_grocery_category,2259853,6210052.99,4831,8019,25,2255022
+excluded_special_category,29507,643832.96,173,625,0,0
+missing_category,10190,10678.69,7898,7902,0,0
+outside_grocery_department_scope,296182,1192898.44,1564,2304,11,0

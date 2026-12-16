@@ -1,0 +1,21 @@
+# Publish only the essential portfolio files. Everything else stays local.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/results/
+!/sql/
+
+# Essential documentation
+/docs/*
+!/docs/business_findings.md
+!/docs/data_dictionary.md
+!/docs/metric_definitions.md
+
+# Saved query results
+/results/*
+!/results/*.csv
+
+# SQL workbooks
+/sql/*
+!/sql/*.sql

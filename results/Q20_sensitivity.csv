@@ -1,0 +1,5 @@
+window_weeks,policy,earlier_start_week,earlier_end_week,later_start_week,later_end_week,households,increasing_households,decreasing_households,unchanged_households,zero_baseline_households,earlier_sales,later_sales,aggregate_change_pct
+13,all_source_lines,76,88,89,101,2500,1297,1127,76,176,1142013.50,1203724.94,5.40
+13,positive_quantity_only,76,88,89,101,2500,1297,1127,76,176,1142011.81,1203723.38,5.40
+26,all_source_lines,50,75,76,101,2500,1299,1178,23,93,2287199.56,2345738.44,2.56
+26,positive_quantity_only,50,75,76,101,2500,1299,1178,23,93,2287190.02,2345735.19,2.56

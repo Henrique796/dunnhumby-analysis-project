@@ -1,0 +1,5 @@
+status,sales_positive_cells,retailer_sales,mean_sales_per_sales_positive_cell
+Display and mailer,13028,40593.82,3.12
+Display only,16470,48916.72,2.97
+Mailer only,27361,91802.89,3.36
+No matching promotion record,200123,666030.87,3.33

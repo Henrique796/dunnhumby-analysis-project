@@ -1,0 +1,9 @@
+issue,rows
+assignment_without_campaign,0
+redemption_without_assignment,0
+coupon_without_campaign,0
+coupon_without_product,0
+redemption_without_coupon_campaign,0
+assignment_without_observed_household,0
+transaction_without_demographics,1168429
+transaction_without_product,0

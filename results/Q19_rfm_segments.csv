@@ -1,0 +1,5 @@
+segment,households,household_share_pct,retailer_sales,sales_share_pct,mean_baskets,mean_recency_days
+"Recent, frequent",639,25.56,3944848.93,48.96,226.31,1.12
+Other score combinations,1514,60.56,3193277.11,39.63,64.77,37.77
+"Less recent, frequent",163,6.52,700867.51,8.70,164.75,35.55
+"Recent, less frequent",184,7.36,218469.53,2.71,37.79,1.33
