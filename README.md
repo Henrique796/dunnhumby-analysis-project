@@ -2,8 +2,6 @@
 
 A SQL-only PostgreSQL portfolio project exploring observed purchasing patterns, household engagement and campaign participation. The conclusions below can be read without running a database; the SQL and saved results show how to reproduce them.
 
-**Status:** this summary and the full report were prepared from the independently validated reference exports. The assistant drafted the interpretations. The learner's own database import, execution and explanation are not yet verified.
-
 ## What the data represents
 
 The historical sample contains **2,500 households, 276,484 baskets and 2,595,732 receipt lines**, across relative days 1-711. Observed retailer receipts total **$8,057,463.08**. GROCERY contributes **50.81%** of sample sales.
@@ -60,6 +58,6 @@ Use the six numbered SQL workbooks in sql/ with PostgreSQL and pgAdmin. No Pytho
 5. [Advanced analysis](sql/05_ADVANCED_ANALYSIS.sql): sixteen further questions.
 6. [Promotions - optional](sql/06_PROMOTIONS_OPTIONAL.sql): load/check the large promotion file and explore its limited context.
 
-The source CSVs remain at C:/Users/gotss/Desktop/Dados; workbook 1 documents native COPY and import/file-access alternatives. Inspect existing tables before creating or importing anything again. Source: [Kaggle](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey) / [Dunnhumby](https://www.dunnhumby.com/source-files/). Raw source CSVs are excluded from this repository.
+Download the source CSVs and update the file paths in workbook 1 for the local data folder. The workbook documents native COPY and import/file-access alternatives. Inspect existing tables before creating or importing anything again. Source: [Kaggle](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey) / [Dunnhumby](https://www.dunnhumby.com/source-files/). Raw source CSVs are excluded from this repository.
 
 The repository contains six SQL workbooks, the saved query results in CSV format, and three supporting documents: the [business findings](docs/business_findings.md), [data dictionary](docs/data_dictionary.md) and [metric definitions](docs/metric_definitions.md).

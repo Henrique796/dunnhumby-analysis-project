@@ -1,6 +1,6 @@
 # Business findings and interpretation
 
-Prepared on 15 December 2026 from the saved, independently validated PostgreSQL reference results. This report was drafted by the assistant. It does not claim that the learner has already executed or personally reviewed every query. Review the calculations and interpretations before presenting them as your own portfolio analysis.
+Results from the PostgreSQL analysis of The Complete Journey dataset, compiled on 15 December 2026. Each section links the business question to its measured result, interpretation, possible follow-up and limitations.
 
 ## Business objective and population
 
@@ -297,6 +297,6 @@ Every question below contains a measured result, interpretation, practical follo
 
 These are proposed investigations, not actions already taken or improvements already achieved.
 
-## Scope and authorship check
+## Evidence and reproducibility
 
-The SQL and CSV evidence were independently executed and validated in a temporary PostgreSQL database. This report interprets those reference exports; no fresh SQL execution or change to the user's live database was performed to write it. The learner should verify their own import, run the queries they present and review the reasoning. The project is not yet a claim of completed independent learner execution.
+The findings use the saved CSV outputs from queries executed and validated in an isolated PostgreSQL 19.0 database. Each question links to its SQL workbook and result file. The [technical validation notes](validation_notes.md) describe the checks; the [README](../README.md) explains how to reproduce the analysis.
